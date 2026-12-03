@@ -13,7 +13,7 @@ dizilab:https://dizilab.cc
 dizimag:https://ddizimag2.icu
 dizimia:https://dizimia.live
 dizipalgercek:https://dizipal3010.com
-dizipalorjinal2:https://dizipal2162.com
+dizipalorjinal2:https://dizipal2163.com
 dizipalyedek:https://dizipal1828.com
 dizipod:https://dizipod.com
 dizirella:https://dizirella.one
@@ -24,7 +24,7 @@ dizist:https://dizist.live
 diziyou:https://www.diziyou.love
 dmax:https://www.dmax.com.tr
 dramaizle:https://dramaflix.net
-filmcenneti:https://pcfilmizle.com
+filmcenneti:https://hdpcfilmizle.com
 filmekseni:https://filmekseni.vip
 filmizlech:https://filmizlech.org
 filmmakinesi:https://filmmakinesi.to
@@ -38,7 +38,7 @@ hdfilmcehennemi2:https://www.hdfilmcehennemi2.biz
 hdfilmizle_life:https://www.hdfilmizle.live
 hdfilmizle_to:https://www.hdfilmizle.live
 imdb:https://api.themoviedb.org/3
-jetfilmizle:https://jetfilmizle.app
+jetfilmizle:https://jetfilmizle.eu
 kultfilmler:https://kultfilmler.net
 liderfilmizle:https://liderfilmizle.nl
 mahsundizi:https://mahsundizi9.com
