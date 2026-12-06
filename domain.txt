@@ -43,7 +43,7 @@ imdb:https://api.themoviedb.org/3
 jetfilmizle:https://jetfilmizle.eu
 kultfilmler:https://kultfilmler.net
 liderfilmizle:https://liderfilmizle.vip
-mahsundizi:https://mahsundizi9.com
+mahsundizi:https://mahsundizi10.com
 openanime:https://openani.me
 roketdizi:https://roketdizi.life
 selcukflix:https://selcukflix.app
