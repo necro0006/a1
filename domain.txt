@@ -28,6 +28,7 @@ dramaizle:https://dramaflix.net
 filmcenneti:https://hdpcfilmizle.com
 filmekseni:https://filmekseni.pro
 filmizlech:https://filmizlech.org
+filmizletv:https://filmizletv.to
 filmmakinesi:https://filmmakinesi.to
 filmmodu:https://www.filmmodu.one
 fullhdfilm:https://hdfilm.us/
