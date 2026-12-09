@@ -14,8 +14,8 @@ dizimag:https://ddizimag2.icu
 dizimia:https://dizimia.live
 dizipalgercek:https://dizipal3010.com
 dizipalorjinal:https://dizipal1601.com
-dizipalorjinal2:https://dizipal2164.com
-dizipalyedek:https://dizipal1831.com
+dizipalorjinal2:https://dizipal2165.com
+dizipalyedek:https://dizipal1832.com
 dizipod:https://dizipod.com
 dizirella:https://dizirella.one
 dizirex:https://dizirex.com
@@ -63,4 +63,5 @@ webteizle:https://webteizle.info
 yabancidizi:https://yabancidizi.news
 yabancidizicafe:https://yabancidizi.cafe
 yabancidizilertv:https://www.dizizon.com
+yabancidiziliveeyap:https://yabancidizi.live
 yesilcamtv:https://yesilcamtv.com.tr
