@@ -7,7 +7,7 @@ dizibak:https://dizibak.net
 dizibal:https://dizibal.org
 dizibox:https://www.dizibox.live
 dizifilm:https://dizifilmizle.to
-dizigom:https://ddizibox.icu
+dizigom:https://ddizibox.live
 dizikorea:https://dizikorea3.com
 dizilab:https://dizilab.cc
 dizimag:https://ddizimag4.live
@@ -51,7 +51,7 @@ sezonlukdizi:https://sezonlukdizi.cc
 sinemacx:https://sinemacc.com
 sinezy:https://sinezy.si
 supercartoons:https://www.supercartoons.net
-telifbox:https://ddizipal.biz
+telifbox:https://ddizipal2.fit
 tlc:https://www.tlctv.com.tr
 turkanime:https://www.turkanime.tv
 tvdiziler:https://tvdiziler.tv
