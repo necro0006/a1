@@ -13,7 +13,7 @@ dizilab:https://dizilab.cc
 dizimag:https://ddizimag4.live
 dizimia:https://dizimia.live
 dizipalgercek:https://dizipal3010.com
-dizipalorjinal:https://dizipal1605.com
+dizipalorjinal:https://dizipal1610.com
 dizipalorjinal2:https://dizipal2168.com
 dizipalyedek:https://dizipal1838.com
 dizipod:https://dizipod.com
@@ -24,7 +24,6 @@ dizist:https://dizist.live
 diziyou:https://www.diziyou.love
 dmax:https://www.dmax.com.tr
 dramaizle:https://dramaflix.net
-filmcenneti:https://hdpcfilm.com
 filmekseni:https://filmekseni.pro
 filmizlech:https://filmizlech.org
 filmizletv:https://filmizletv.to
@@ -32,7 +31,6 @@ filmmakinesi:https://filmmakinesi.to
 filmmodu:https://filmmodu.cc
 fullhdfilm:https://hdfilm.us/
 fullhdfilmizlesene:https://www.fullhdfilmizlesene.now
-havenflix:https://havenflix.com
 hdcehennemvip:https://hdfilmcehennemi.vip
 hdfilmcehennemi:https://www.hdfilmcehennemi.is
 hdfilmcehennemi2:https://www.hdfilmcehennemi2.biz
@@ -56,10 +54,8 @@ tlc:https://www.tlctv.com.tr
 turkanime:https://www.turkanime.tv
 tvdiziler:https://tvdiziler.tv
 ultimate:https://api.themoviedb.org/3
-vidsrc:https://api.themoviedb.org/3
 wcoflix:https://www.wcoforever.net
 webteizle:https://webteizle.info
 yabancidizi:https://yabancidizi.news
 yabancidizicafe:https://yabancidizi.cafe
 yabancidizilertv:https://www.dizizon.com
-yesilcamtv:https://yesilcamtv.com.tr
